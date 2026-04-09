@@ -1,0 +1,14 @@
+databaseFormatVersion: 1
+type: web
+name: scroll2jobs-backend
+envVars:
+  - key: NODE_ENV
+    value: production
+  - key: PORT
+    value: 10000
+  - key: JWT_SECRET
+    generateValue: true
+  - key: TELEGRAM_BOT_TOKEN
+    sync: false
+  - key: CLIENT_URL
+    value: https://sumiththota.netlify.app
